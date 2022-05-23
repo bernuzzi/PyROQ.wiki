@@ -2,11 +2,12 @@
 
 Page to collect setups and results for the TEOB-SPA, MLGW-BNS and TEOB-SPA-NRPMw ROQs.
 
-# Injections parameters
+# PE runs and injections setup
 
-* GW170817-like injection
-* GW190425-like injection
-* 22-only
+* No time-dependence of antenna pattern functions, hence in ET runs fixed sky position for consistency.
+* Phi-marginalisation in PE.
+* GW170817 run on real data to showcase MLGW-BNS speedup vs TEOB-SPA (the speedup is much larger when applying the ROQ).
+* One GW170817-like and one GW190425-like injections for ET, using only the (l,m)=(2,2,) mode.
 
 # ROQ parameters
 
@@ -14,7 +15,7 @@ Page to collect setups and results for the TEOB-SPA, MLGW-BNS and TEOB-SPA-NRPMw
 
 ## LVK runs
 
-* [`f-min`, `f-max`] = [?,?] Hz (**check LVK papers**)
+* [`f-min`, `f-max`] = [20,2048] Hz (**check LVK papers**)
 * Whole MLGW-BNS training range.
 
 ## ET runs 
@@ -24,8 +25,6 @@ Page to collect setups and results for the TEOB-SPA, MLGW-BNS and TEOB-SPA-NRPMw
   [`f-min`, `f-max`] = [{2,5,10}, 2048] Hz
 
 * Targeted on injections using Fisher-matrix estimates (using both GWFish and GWBench to check systematics).
-* No time-dependence of antenna pattern functions, hence fixed sky position for consistency.
-* Phi-marginalisation in PE.
 
 # Accuracy 
 
