@@ -29,7 +29,7 @@ Page to collect setups and results for the TEOB-SPA, MLGW-BNS and TEOB-SPA-NRPMw
 # Accuracy 
 
 * To ensure h_ROQ is faithful to h at a certain SNR (in the high SNR limit, and already assuming normalised waveforms), 2 M < D/(SNR^2), with M = 1 - < h_ROQ | h>. The metric used to assess ROQ convergence is <h - h_ROQ | h - h_ROQ> = 2(1 - < h| h_ROQ >) = 2M.
-Hence, for SNR~2000, this implies a minimum linear tolerance=1e-6, with D=5 (which is very conservative, see [here](https://journals.aps.org/prresearch/pdf/10.1103/PhysRevResearch.2.023151) for the calibration of D using posterior sampling). 
+Hence, for SNR~2000, this implies a minimum linear tolerance=1e-6, with D=5 (which is very conservative, see [here](https://journals.aps.org/prresearch/pdf/10.1103/PhysRevResearch.2.023151) for the calibration of D using posterior sampling). With tol=1e-3 we are faithful up to SNR=70.
 
   Same level of accuracy required on quadratic basis (**justify**: because they enter at the same order in logL?).
 
