@@ -14,7 +14,7 @@ How many injections?
 
 [`f-min`, `f-max`] = [?, ?]
 
-`seglen` is fixed by the injections longest waveform.		
+`seglen` is fixed by the injections longest waveform, from [here](https://pypi.org/project/gw-frequencies/#description).		
 
 * Whole MLGW-BNS training range?
 * Targeted on injections? Which parameters?
