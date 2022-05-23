@@ -26,4 +26,4 @@ Hence, for SNR~2000, this implies a minimum linear tolerance=1e-6, with D=5 (whi
 
 Same level of accuracy required on quadratic basis (**justify**: because they enter at the same order in logL?).
 
-* Of course, this has to be smaller than the match of the model to NR. Not a concern here, since we are considering simulations and for TEOB M=e-4 at best.
+* Of course, this has to be smaller than the match of the model to NR. Not a concern here, since we are considering simulations and for TEOB M=1e-4 at best.
