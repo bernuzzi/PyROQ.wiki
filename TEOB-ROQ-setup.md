@@ -4,7 +4,7 @@ Page to collect setups and results for the TEOB-SPA, MLGW-BNS and TEOB-SPA-NRPMw
 
 # PE runs and injections setup
 
-* No time-dependence of antenna pattern functions, hence in ET runs fixed sky position for consistency.
+* No time-dependence of antenna pattern functions, hence in ET-runs fixed sky-position for consistency.
 * Phi-marginalisation in PE.
 * GW170817 run on real data to showcase MLGW-BNS speedup vs TEOB-SPA (the speedup is much larger when applying the ROQ).
 * One GW170817-like and one GW190425-like injections for ET, using only the (l,m)=(2,2) mode.
@@ -15,8 +15,9 @@ Page to collect setups and results for the TEOB-SPA, MLGW-BNS and TEOB-SPA-NRPMw
 
 ## LVK runs
 
-* [`f-min`, `f-max`] = [20,2048] Hz (**check LVK papers**)
-* Whole MLGW-BNS training range.
+* Two bases:
+  * One GW170817-targeted bases (whole posterior support), with * [`f-min`, `f-max`] = [23,2048] Hz
+  * Whole MLGW-BNS training range, with [`f-min`, `f-max`] = [20,2048] Hz
 
 ## ET runs 
 
