@@ -27,6 +27,8 @@ Page to collect setups and results for the TEOB-SPA, MLGW-BNS and TEOB-SPA-NRPMw
 
 * Targeted on injections using Fisher-matrix estimates (using both GWFish and GWBench to check systematics).
 
+* Seba: 2 injections ET 1.4+1.4 22 nospin from low frequency 10-15Hz, recovery with spinning 22, EOB and ML.
+
 # Accuracy 
 
 * To ensure h_ROQ is faithful to h at a certain SNR (in the high SNR limit, and already assuming normalised waveforms), 2 M < D/(SNR^2), with M = 1 - < h_ROQ | h>. The metric used to assess ROQ convergence is <h - h_ROQ | h - h_ROQ> = 2(1 - < h| h_ROQ >) = 2M.
